@@ -1,0 +1,5 @@
+[     150ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/p/V0LnQfrn-7InQqTq:0
+[    2365ms] TypeError: Failed to execute 'measure' on 'Performance': '​PublicNotePage' cannot have a negative time stamp.
+    at flushComponentPerformance (http://localhost:3000/_next/static/chunks/b06e3_next_dist_compiled_react-server-dom-turbopack_0275129c._.js:2139:45)
+    at flushComponentPerformance (http://localhost:3000/_next/static/chunks/b06e3_next_dist_compiled_react-server-dom-turbopack_0275129c._.js:2111:31)
+    at flushInitialRenderPerformance (http://localhost:3000/_next/static/chunks/b06e3_next_dist_compiled_react-server-dom-turbopack_0275129c._.js:2301:74)
